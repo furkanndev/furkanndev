@@ -47,7 +47,7 @@ I am **Furkan Gültekin**, a **Software Developer & Desktop Architect** speciali
   * **[AuraPDF Pro](https://github.com/furkanndev/AuraPDF)** &mdash; Adobe Acrobat-grade Windows PDF workstation with on-canvas direct text editing, PyMuPDF engine, digital stylus signatures, AcroForms, and format conversion pipelines.
   * **[Keystone](https://github.com/furkanndev/KeyStone)** &mdash; Post-installation Windows deployment suite with 140+ Winget silent package installer, Win32 registry optimizer, and workstation migration manifests.
 * **Academic Foundation:** B.S. in Information Systems Engineering.
-* **Direct Transmission:** **[ffurkangltkn@gmail.com](mailto:ffurkangltkn@gmail.com)** &bull; **[furkanndev.github.io](https://furkanndev.github.io)**
+* **Direct Transmission:** **[furkanndev.github.io](https://furkanndev.github.io)**
 
 ---
 
@@ -234,11 +234,6 @@ Unified post-installation Windows workstation setup suite, package deployment en
 > *"Open for high-impact systems software, native desktop engineering, and architecture collaboration."*
 
 <table>
-  <tr>
-    <td width="20%"><code>EMAIL</code></td>
-    <td><a href="mailto:ffurkangltkn@gmail.com"><b>ffurkangltkn@gmail.com</b></a> &mdash; <i>Direct communications & system inquiries</i></td>
-    <td align="right"><code>hello &rarr;</code></td>
-  </tr>
   <tr>
     <td width="20%"><code>PORTFOLIO</code></td>
     <td><a href="https://furkanndev.github.io"><b>furkanndev.github.io</b></a> &mdash; <i>Live interactive portfolio & architecture station</i></td>
