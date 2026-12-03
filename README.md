@@ -103,7 +103,7 @@ Unified post-installation Windows workstation setup suite, package deployment en
 ---
 
 <a id="03-works"></a>
-### `03 · WORKS` &mdash; Things I've Built (<!-- WORKS_COUNT:START -->All 11 Repositories<!-- WORKS_COUNT:END -->)
+### `03 · WORKS` &mdash; Things I've Built (<!-- WORKS_COUNT:START -->All 10 Repositories<!-- WORKS_COUNT:END -->)
 
 <!-- WORKS_TABLE:START -->
 | Index | Repository & Domain | Core Stack | Key Capabilities & Architecture |
@@ -195,7 +195,7 @@ Unified post-installation Windows workstation setup suite, package deployment en
 <div align="center">
   <sub>
     <!-- TELEMETRY_STATS:START -->
-    <code>11 REPOSITORIES</code> &bull;
+    <code>10 REPOSITORIES</code> &bull;
     <code>2 PRODUCTION FLAGSHIPS</code> &bull;
     <code>5 CORE LANGUAGES</code> &bull;
     <code>100% OFFLINE PRIVACY</code>
