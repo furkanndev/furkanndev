@@ -20,8 +20,8 @@
   <sub>
     <!-- BROADCAST_TAPE:START -->
     <code>● BROADCAST TAPE:</code>
-    <code>AURAPDF PRO v2.3.2</code> &bull;
-    <code>KEYSTONE WORKSTATION DEPLOYMENT v3.1.6</code> &bull;
+    <code>AURAPDF PRO v2.3.3</code> &bull;
+    <code>KEYSTONE WORKSTATION DEPLOYMENT v3.2.7</code> &bull;
     <code>NEW: STASHNODE</code> &bull;
     <code>NEW: NEXTLOOM</code> &bull;
     <code>IN-PAGE PDF CANVAS ENGINE</code> &bull;
@@ -58,8 +58,8 @@ I am **Furkan Gültekin**, a **Software Developer & Desktop Architect** speciali
 <!-- CURRENTLY:START -->
 | Signal | Focus Area | What's Shipped & Active |
 | :---: | :--- | :--- |
-| `[LIVE]` | **[AuraPDF Pro v2.3.2](https://github.com/furkanndev/AuraPDF)** | Standalone installer (`.exe`) deployed via Inno Setup 6; verified on-canvas direct text mutation, coordinate-aligned sandwich OCR, and AcroForm fill/serialization pipelines. |
-| `[STABLE]` | **[Keystone Suite v3.1.6](https://github.com/furkanndev/KeyStone)** | Finalized curated 140+ software package database, real-time registry state validator (`HKCU`/`HKLM`), and automated workstation migration manifests. |
+| `[LIVE]` | **[AuraPDF Pro v2.3.3](https://github.com/furkanndev/AuraPDF)** | Standalone installer (`.exe`) deployed via Inno Setup 6; verified on-canvas direct text mutation, coordinate-aligned sandwich OCR, and AcroForm fill/serialization pipelines. |
+| `[STABLE]` | **[Keystone Suite v3.2.7](https://github.com/furkanndev/KeyStone)** | Finalized curated 140+ software package database, real-time registry state validator (`HKCU`/`HKLM`), and automated workstation migration manifests. |
 | `[ACTIVE]` | **[Social-Saver](https://github.com/furkanndev/Social-Saver)** | Zero-receipt CDN stream interceptor (`seen = false`) with automated webview session token persistence and in-memory streaming `.zip` exporter. |
 | `[DAEMON]` | **[DirectoryChangeMonitor](https://github.com/furkanndev/DirectoryChangeMonitorService)** | Supervised Linux systemd background daemon auditing filesystem mutations with zero polling overhead via kernel `inotifywait`. |
 | `[NEW]` | **[StashNode](https://github.com/furkanndev/StashNode)** | A lightweight media downloader that runs in Docker on a home server. Using iOS Shortcuts, it downloads content in the background from Instagram (Reels, posts/ca… (Python) |
